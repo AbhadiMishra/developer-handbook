@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "handbook": {
+      "serverUrl": "https://handbook-submission-inbox.dontknoww007.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_KEY"
+      }
+    }
+  }
+}
