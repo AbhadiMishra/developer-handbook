@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "handbook-online": {
+      "type": "http",
+      "url": "https://handbook-submission-inbox.dontknoww007.workers.dev/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.device_key}" }
+    }
+  }
+}

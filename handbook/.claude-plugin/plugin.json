@@ -1,0 +1,15 @@
+{
+  "name": "handbook",
+  "version": "1.0.0",
+  "author": { "name": "Abhadi Mishra" },
+  "description": "Search and read published handbook entries, and send new ones for review. Needs an access key from the owner.",
+  "userConfig": {
+    "device_key": {
+      "type": "string",
+      "title": "Access key",
+      "description": "The personal key the handbook owner gave you. Do not share it.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
