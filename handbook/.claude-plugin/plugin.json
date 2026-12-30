@@ -1,7 +1,7 @@
 {
   "name": "handbook",
   "version": "1.0.0",
-  "author": { "name": "Abhadi Mishra" },
+  "author": { "name": "Abhinav Mishra" },
   "description": "Search and read published handbook entries, and send new ones for review. Needs an access key from the owner.",
   "userConfig": {
     "device_key": {

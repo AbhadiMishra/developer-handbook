@@ -1,6 +1,6 @@
 # Developer handbook for Claude Code, Codex and Antigravity
 
-By Abhadi Mishra.
+By Abhinav Mishra.
 
 Search and read real engineering problems and how they were solved, and send in your own.
 

@@ -1,7 +1,7 @@
 {
   "name": "developer-handbook",
   "description": "Connect Claude Code to a personal developer handbook. Needs an access key from the owner.",
-  "owner": { "name": "Abhadi Mishra" },
+  "owner": { "name": "Abhinav Mishra" },
   "plugins": [
     { "name": "handbook", "source": "./handbook", "description": "Search and read published handbook entries, and send new ones for review. Needs an access key from the owner." }
   ]
